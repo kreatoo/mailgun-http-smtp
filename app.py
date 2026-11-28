@@ -188,7 +188,7 @@ def main() -> None:
         port=BIND_PORT,
         ssl_context=context,
         auth_required=True,
-        auth_require_tls=True,
+        auth_require_tls=False,
         auth_callback=authenticated,
         data_size_limit=10 * 1024 * 1024,
         enable_SMTPUTF8=True,
